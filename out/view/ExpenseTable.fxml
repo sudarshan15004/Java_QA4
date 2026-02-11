@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/25.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.ExpenseController">
+
+    <TableView fx:id="table">
+        <columns>
+            <TableColumn fx:id="idCol" text="ID"/>
+            <TableColumn fx:id="descCol" text="Description"/>
+            <TableColumn fx:id="amountCol" text="Amount"/>
+            <TableColumn fx:id="dateCol" text="Date"/>
+        </columns>
+    </TableView>
+
+    <DatePicker fx:id="datePicker"/>
+    <TextField fx:id="descField" promptText="Description"/>
+    <TextField fx:id="amountField" promptText="Amount"/>
+
+    <HBox spacing="10">
+        <Button text="Update" onAction="#updateExpense"/>
+        <Button text="Delete" onAction="#deleteExpense"/>
+    </HBox>
+</VBox>

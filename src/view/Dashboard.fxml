@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/25.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.DashboardController"
+      alignment="CENTER" spacing="25">
+
+    <Label text="Expense Tracker" style="-fx-font-size:22px"/>
+    <Button text="Add New Expense" onAction="#openExpenseForm"/>
+    <Button text="View / Update / Delete Expenses"
+            onAction="#openExpenseTable"/>
+</VBox>
